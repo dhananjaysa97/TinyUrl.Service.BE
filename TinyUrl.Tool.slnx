@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TinyUrl.Core/TinyUrl.Core.csproj" />
+  <Project Path="TinyUrl.Tests/TinyUrl.Tests.csproj" />
+  <Project Path="TinyUrl.Tool/TinyUrl.Tool.csproj" />
+</Solution>
