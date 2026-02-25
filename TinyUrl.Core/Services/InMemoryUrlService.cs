@@ -71,7 +71,7 @@ public class InMemoryUrlService : IUrlService
         return null;
     }
 
-    public UrlMapping GetUrlDetails(string shortUrl)
+    public UrlMapping? GetUrlDetails(string shortUrl)
     {
         return _urls.TryGetValue(shortUrl, out var mapping) ? mapping : null;
     }

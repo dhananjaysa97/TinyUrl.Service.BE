@@ -16,7 +16,7 @@ public interface IUrlService
 
     string? NavigateUsingTinyUrl(string shortUrl);
 
-    UrlMapping GetUrlDetails(string shortUrl);
+    UrlMapping? GetUrlDetails(string shortUrl);
 
     IEnumerable<UrlMapping> All();
 
