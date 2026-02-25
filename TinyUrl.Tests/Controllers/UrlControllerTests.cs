@@ -37,7 +37,7 @@ public class UrlControllerTests
             CreatedAt = DateTime.UtcNow
         };
 
-        _mockService.Setup(s => s.CreateAsync(request.LongUrl, request.code))
+        _mockService.Setup(s => s.CreateAsync(request.LongUrl, request.customCode))
             .ReturnsAsync(mapping);
 
         var result = await _controller.Create(request);

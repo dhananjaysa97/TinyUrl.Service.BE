@@ -13,7 +13,7 @@ public class UrlController(IUrlService urlService) : ControllerBase
     {
         try
         {
-            UrlMapping mapping = await urlService.CreateAsync(request.LongUrl, request.code);
+            UrlMapping mapping = await urlService.CreateAsync(request.LongUrl, request.customCode);
             var fullTinyUrl = $"{Request.Scheme}://{Request.Host}/{mapping.ShortCode}";
             return Ok(new
             {
@@ -65,4 +65,4 @@ public class UrlController(IUrlService urlService) : ControllerBase
 
 }
 
-public record CreateUrlRequest(string LongUrl, string? code);
+public record CreateUrlRequest(string LongUrl, string? customCode);
